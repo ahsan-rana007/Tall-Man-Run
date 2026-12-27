@@ -1,5 +1,7 @@
 # Tall Man Run
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Tall-Man-Run/)**
+
 A hyper-casual 3D runner built in Unity. Your character runs down a track, passes through gates that grow or shrink his body, and must reach the finish tall enough to win the level.
 
 ## Gameplay / Features
